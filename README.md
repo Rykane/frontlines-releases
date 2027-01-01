@@ -5,7 +5,7 @@
 <h3 align="center">A tactical WW2 shooter about holding the line, one region at a time.</h3>
 
 <p align="center">
-  <a href="https://github.com/frontlinesgame/frontlines-releases/releases/download/launcher-1.0.11/FrontlineLauncherSetup-1.0.11.exe"><b>Download the launcher for Windows</b></a>
+  <a href="https://github.com/frontlinesgame/frontlines-releases/releases/download/launcher-1.0.12/FrontlineLauncherSetup-1.0.12.exe"><b>Download the launcher for Windows</b></a>
   &nbsp;·&nbsp; <a href="#download-and-install">How to install</a>
   &nbsp;·&nbsp; <a href="https://github.com/frontlinesgame/frontlines-releases/releases">All releases</a>
 </p>
@@ -72,7 +72,7 @@ Frontlines is a first-person shooter where the whole map is the battlefield. Two
 
 You need a 64-bit Windows 10 or 11 PC with a DirectX 12 graphics card, about 2 GB of free disk space, and an internet connection.
 
-1. **Download the launcher:** [FrontlineLauncherSetup-1.0.11.exe](https://github.com/frontlinesgame/frontlines-releases/releases/download/launcher-1.0.11/FrontlineLauncherSetup-1.0.11.exe) (114 MB).
+1. **Download the launcher:** [FrontlineLauncherSetup-1.0.12.exe](https://github.com/frontlinesgame/frontlines-releases/releases/download/launcher-1.0.12/FrontlineLauncherSetup-1.0.12.exe) (114 MB).
 2. **Open the file.** Windows may show "Windows protected your PC", because the installer isn't signed yet. If you downloaded it from this page, select **More info**, then **Run anyway**.
 3. **Create an account.** Select **Create an account** and choose a name and password. No email is needed. Write down the recovery code: it is the only way back in if you forget your password.
 4. **Install the game.** Select **Install**, choose a folder, and select **Install** again. The download is about 775 MB.
